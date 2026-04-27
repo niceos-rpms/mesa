@@ -1,0 +1,146 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "http://www.mesa3d.org"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "name": "mesa",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "mesa"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "25.3.1-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "4848364db12e62beba9b51c34ed63c45eda87989adbec7ed3dd836dc88f61466"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "f74916a813de1874193cdb63033543b7ccfa7283f9b39ab403c17c0a3292dd6f"
+        }
+      ],
+      "purl": "pkg:rpm/mesa@25.3.1-1",
+      "type": "library",
+      "version": "25.3.1-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "059d0d985622f49588f01aa29152804f4da8ffe6add046e00a52923379c2d8da"
+        }
+      ],
+      "name": "mesa-25.3.1.tar.xz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://mesa.freedesktop.org/archive/mesa-25.3.1.tar.xz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "mesa-25.3.1.tar.xz"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "68e7be52203a4457ea97d9c4744661a07fc3d78edb44a86b43349fb66f09147a"
+        }
+      ],
+      "name": "Mesa-MLAA-License-Clarification-Email.txt",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "1"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://src.fedoraproject.org/rpms/mesa/raw/rawhide/f/Mesa-MLAA-License-Clarification-Email.txt"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "Mesa-MLAA-License-Clarification-Email.txt"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "http://www.mesa3d.org"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "name": "mesa",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "mesa"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "25.3.1-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "4848364db12e62beba9b51c34ed63c45eda87989adbec7ed3dd836dc88f61466"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "f74916a813de1874193cdb63033543b7ccfa7283f9b39ab403c17c0a3292dd6f"
+        }
+      ],
+      "purl": "pkg:rpm/mesa@25.3.1-1",
+      "type": "library",
+      "version": "25.3.1-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

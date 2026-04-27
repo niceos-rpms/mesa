@@ -1,0 +1,179 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:mesa:mesa:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "bison",
+      "cargo",
+      "cbindgen",
+      "clang",
+      "cmake",
+      "flex",
+      "gcc",
+      "glslang-devel",
+      "libclc",
+      "libglvnd-devel",
+      "llvm-devel",
+      "lm_sensors-devel",
+      "make",
+      "meson",
+      "ninja-build",
+      "pkgconfig",
+      "pkgconfig(expat)",
+      "pkgconfig(libdrm) >= 2.4.122",
+      "pkgconfig(libelf)",
+      "pkgconfig(libffi)",
+      "pkgconfig(libva)",
+      "pkgconfig(vdpau)",
+      "pkgconfig(vulkan)",
+      "pkgconfig(wayland-client)",
+      "pkgconfig(wayland-server)",
+      "pkgconfig(x11)",
+      "pkgconfig(x11-xcb)",
+      "pkgconfig(xcb)",
+      "pkgconfig(xcb-dri2)",
+      "pkgconfig(xcb-dri3)",
+      "pkgconfig(xcb-glx)",
+      "pkgconfig(xcb-present)",
+      "pkgconfig(xcb-randr)",
+      "pkgconfig(xcb-shm)",
+      "pkgconfig(xcb-sync)",
+      "pkgconfig(xcb-xfixes)",
+      "pkgconfig(xdamage)",
+      "pkgconfig(xext)",
+      "pkgconfig(xfixes)",
+      "pkgconfig(xrandr)",
+      "pkgconfig(xshmfence)",
+      "pkgconfig(xxf86vm)",
+      "python3-mako",
+      "python3-markupsafe",
+      "python3-ply",
+      "python3-pyyaml",
+      "python3-setuptools",
+      "rust",
+      "rust-bindgen",
+      "rustfmt",
+      "wayland-protocols-devel",
+      "xorgproto"
+    ],
+    "Provides": [
+      "libGL",
+      "libgbm",
+      "libgbm-devel",
+      "mesa-devel",
+      "mesa-dri-drivers"
+    ],
+    "Requires": [
+      "(mesa-dri-drivers = 25.3.1-1 if mesa-dri-drivers)",
+      "expat",
+      "libdrm",
+      "libglvnd-egl",
+      "libglvnd-glx",
+      "libva",
+      "libwayland-server",
+      "mesa = 25.3.1-1",
+      "mesa-dri-drivers",
+      "mesa-libgbm = 25.3.1-1",
+      "vulkan-loader"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/mesa@25.3.1-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "f74916a813de1874193cdb63033543b7ccfa7283f9b39ab403c17c0a3292dd6f",
+  "metadata_format": 2,
+  "package_dir": "mesa",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/mesa.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "mesa-25.3.1.tar.xz",
+        "gost12": "fb1cf70aab895fba3840c887700e7235ae71ef356022fd2a349ec0d3af761f0a",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "mesa-25.3.1.tar.xz",
+        "remote_url": "https://mesa.freedesktop.org/archive/mesa-25.3.1.tar.xz",
+        "sha256": "059d0d985622f49588f01aa29152804f4da8ffe6add046e00a52923379c2d8da",
+        "size": 43316044,
+        "token": "https://mesa.freedesktop.org/archive/mesa-25.3.1.tar.xz",
+        "wanted": "mesa-25.3.1.tar.xz"
+      },
+      {
+        "dst_name": "Mesa-MLAA-License-Clarification-Email.txt",
+        "gost12": "cb667f45e428d5c64a44431c45d267718899681625fa6193ccb475478668fc4c",
+        "index": 1,
+        "kind": "Source",
+        "pool_path": "Mesa-MLAA-License-Clarification-Email.txt",
+        "remote_url": "https://src.fedoraproject.org/rpms/mesa/raw/rawhide/f/Mesa-MLAA-License-Clarification-Email.txt",
+        "sha256": "68e7be52203a4457ea97d9c4744661a07fc3d78edb44a86b43349fb66f09147a",
+        "size": 3682,
+        "token": "https://src.fedoraproject.org/rpms/mesa/raw/rawhide/f/Mesa-MLAA-License-Clarification-Email.txt",
+        "wanted": "Mesa-MLAA-License-Clarification-Email.txt"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 2,
+    "total": 2
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "25.3.1-1",
+    "gost12": "6aa94a9f0dc8eaaab4739b08157670e7e1001a46bac20433a3e3d004432c9385",
+    "license": "MIT",
+    "name_tag": "mesa",
+    "preprocessed_sha256": "b4822d5ae1c39c821e211c7611df7fc5fc52979dedd9b48ec27016bd8d7081db",
+    "release": "1",
+    "sha256": "4848364db12e62beba9b51c34ed63c45eda87989adbec7ed3dd836dc88f61466",
+    "summary": "The main Mesa package providing OpenGL, Vulkan, and other graphics APIs",
+    "url": "http://www.mesa3d.org",
+    "version": "25.3.1"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "mesa.freedesktop.org",
+      "src.fedoraproject.org",
+      "www.mesa3d.org"
+    ]
+  }
+}
